@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey, I'm BerlinHeron 🛠️
 
-<!--
-**BerlinHeron/BerlinHeron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · Getting better at Lua
 
-Here are some ideas to get you started:
+Learning by breaking. | CS student • Java & Kotlin • home labs & space
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Off-screen:** Enjoys skateboarding. Usually outside when the weather cooperates.
+
+**Daily drivers:** `JavaScript` · `Rust & Linux` · `Kotlin` · `SQL & PostgreSQL` · `SQL` · `Python & PyTorch` · `TypeScript & Next.js`
+
+**Currently:** Learning Rust and SQL; Building a bot for personal use; Exploring CLI design.
+
+**Quick intro:** iOS developer · Rust.
+
+**Spoken languages:** Native Arabic, fluent Japanese
+
+Thanks for stopping by!
